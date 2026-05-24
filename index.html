@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRONEX — Code Without Limits</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-k">K</div>
+        <div class="logo-text-wrap">
+          <span class="logo-name">KRONE<span>X</span></span>
+          <span class="logo-tagline">Code Without Limits</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Головна</a></li>
+        <li><a href="services.html">Послуги</a></li>
+        <li><a href="contact.html">Контакти</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn-primary"><span>Зв'язатись</span></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="contact.html">Контакти</a>
+    <a href="contact.html" class="btn-primary" style="margin-top:8px;justify-content:center"><span>Зв'язатись</span></a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <svg class="circuit-svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+        <line x1="0" y1="200" x2="300" y2="200" stroke="#8A2BE2" stroke-width="1" opacity="0.3" stroke-dasharray="6 4"/>
+        <line x1="300" y1="200" x2="300" y2="350" stroke="#8A2BE2" stroke-width="1" opacity="0.3" stroke-dasharray="6 4"/>
+        <circle cx="300" cy="200" r="4" fill="#F5B700" opacity="0.6"/>
+        <line x1="1200" y1="150" x2="900" y2="150" stroke="#D946EF" stroke-width="1" opacity="0.3" stroke-dasharray="6 4"/>
+        <line x1="900" y1="150" x2="900" y2="300" stroke="#D946EF" stroke-width="1" opacity="0.3" stroke-dasharray="6 4"/>
+        <circle cx="900" cy="150" r="4" fill="#F5B700" opacity="0.6"/>
+        <line x1="100" y1="600" x2="400" y2="600" stroke="#8A2BE2" stroke-width="1" opacity="0.2" stroke-dasharray="6 4"/>
+        <circle cx="400" cy="600" r="3" fill="#D946EF" opacity="0.5"/>
+        <line x1="1100" y1="500" x2="800" y2="500" stroke="#D946EF" stroke-width="1" opacity="0.2" stroke-dasharray="6 4"/>
+        <circle cx="800" cy="500" r="3" fill="#8A2BE2" opacity="0.5"/>
+      </svg>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-hex hex-1">⬡</div>
+      <div class="hero-hex hex-2">⬡</div>
+      <div class="hero-hex hex-3">⬡</div>
+      <div class="hero-hex hex-4">⬡</div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span>
+        IT-компанія нового покоління
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        Ми пишемо код,<br/>
+        <span class="gradient-text">що змінює світ</span>
+      </h1>
+      <p class="hero-desc animate-fade-up delay-2">
+        KRONEX — команда розробників, яка створює сучасні веб-рішення, програмне забезпечення та надає IT-консалтинг для бізнесу будь-якого масштабу.
+      </p>
+      <div class="hero-actions animate-fade-up delay-3">
+        <a href="services.html" class="btn-primary"><span>Наші послуги</span></a>
+        <a href="contact.html" class="btn-outline">Зв'язатись з нами</a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-4">
+        <div class="stat-item">
+          <span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Проєктів</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Років досвіду</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Задоволених клієнтів</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Спеціалістів</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Гортай вниз</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-main">
+            <div class="about-card-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path d="M8 16L24 8L40 16V32L24 40L8 32V16Z" stroke="#8A2BE2" stroke-width="2" fill="rgba(138,43,226,0.1)"/>
+                <path d="M16 22L22 28L32 18" stroke="#F5B700" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Якість гарантована</h3>
+            <p>Кожен проєкт проходить суворий контроль якості</p>
+          </div>
+          <div class="about-card-secondary">
+            <div class="about-tech-stack">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">Docker</span>
+            </div>
+          </div>
+          <div class="about-glow"></div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">Про нас</span>
+          <h2 class="section-title">Технології без<br/><span class="gradient-text">обмежень</span></h2>
+          <p class="section-desc">
+            KRONEX — це команда пристрасних розробників, дизайнерів та IT-стратегів. Ми перетворюємо складні бізнес-задачі на елегантні технологічні рішення.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon-sm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5B700" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Індивідуальний підхід</h4>
+                <p>Кожне рішення розробляється під конкретні потреби клієнта</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon-sm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5B700" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Сучасний стек технологій</h4>
+                <p>Використовуємо найновіші інструменти та фреймворки</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon-sm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5B700" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Підтримка після запуску</h4>
+                <p>Ми залишаємось поруч і після здачі проєкту</p>
+              </div>
+            </div>
+          </div>
+          <a href="services.html" class="btn-primary" style="margin-top:8px"><span>Дізнатись більше</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="services-preview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Що ми робимо</span>
+        <h2 class="section-title">Наші <span class="gradient-text">послуги</span></h2>
+        <p class="section-desc">Від ідеї до готового продукту — ми покриваємо весь цикл розробки</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-index="0">
+          <div class="service-card-glow"></div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3>Веб-розробка</h3>
+          <p>Сучасні, швидкі та адаптивні веб-сайти і веб-застосунки для вашого бізнесу</p>
+          <a href="services.html" class="service-link">Детальніше <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card featured" data-index="1">
+          <div class="service-card-glow"></div>
+          <div class="service-badge">Популярне</div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3>Програмні рішення</h3>
+          <p>Розробка корпоративного ПЗ, автоматизація процесів та інтеграція систем</p>
+          <a href="services.html" class="service-link">Детальніше <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card" data-index="2">
+          <div class="service-card-glow"></div>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+            </svg>
+          </div>
+          <h3>IT-консалтинг</h3>
+          <p>Стратегічне планування, аудит IT-інфраструктури та технологічна трансформація</p>
+          <a href="services.html" class="service-link">Детальніше <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label">Чому KRONEX</span>
+        <h2 class="section-title">Переваги роботи<br/><span class="gradient-text">з нами</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Прозорість</h3>
+          <p>Ви завжди знаєте, на якому етапі знаходиться ваш проєкт. Регулярні звіти та відкрита комунікація.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Швидкість</h3>
+          <p>Agile-підхід дозволяє нам доставляти результат швидко, без втрати якості.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Масштабованість</h3>
+          <p>Рішення, які ростуть разом з вашим бізнесом. Архітектура, розрахована на майбутнє.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>Безпека</h3>
+          <p>Захист даних та кібербезпека — невід'ємна частина кожного нашого рішення.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-glow"></div>
+        <div class="cta-content">
+          <span class="section-label">Готові почати?</span>
+          <h2 class="section-title">Розкажіть нам про<br/><span class="gradient-text">ваш проєкт</span></h2>
+          <p class="section-desc">Безкоштовна консультація та оцінка вашого проєкту протягом 24 годин</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn-primary"><span>Отримати консультацію</span></a>
+            <a href="tel:+4930123456" class="btn-outline">+49 30 1234567</a>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <div class="cta-hex-group">
+            <div class="cta-hex cta-hex-1">⬡</div>
+            <div class="cta-hex cta-hex-2">⬡</div>
+            <div class="cta-hex cta-hex-3">⬡</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:0">
+            <div class="logo-k">K</div>
+            <div class="logo-text-wrap">
+              <span class="logo-name">KRONE<span>X</span></span>
+              <span class="logo-tagline">Code Without Limits</span>
+            </div>
+          </a>
+          <p>Ми створюємо технологічні рішення, що допомагають бізнесу рости та розвиватись у цифровому світі.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="services.html">Послуги</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="services.html">Веб-розробка</a></li>
+            <li><a href="services.html">Програмні рішення</a></li>
+            <li><a href="services.html">IT-консалтинг</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакти</h4>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            +49 30 1234567
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@kronex-it.com
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            www.kronex-it.com
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 KRONEX. Всі права захищені.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Telegram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.198 2.433a2.242 2.242 0 00-1.022.215l-16.5 6.75a2.25 2.25 0 00.126 4.238l3.553 1.184 1.184 3.553a2.25 2.25 0 003.938.39l1.614-2.42 3.553 2.662a2.25 2.25 0 003.495-1.542l2.25-13.5a2.25 2.25 0 00-2.191-2.53z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

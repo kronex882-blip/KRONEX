@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — KRONEX</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-k">K</div>
+        <div class="logo-text-wrap">
+          <span class="logo-name">KRONE<span>X</span></span>
+          <span class="logo-tagline">Code Without Limits</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="services.html">Послуги</a></li>
+        <li><a href="contact.html" class="active">Контакти</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn-primary"><span>Зв'язатись</span></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="contact.html" class="active">Контакти</a>
+    <a href="contact.html" class="btn-primary" style="margin-top:8px;justify-content:center"><span>Зв'язатись</span></a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="container">
+      <span class="section-label animate-fade-up">Ми на зв'язку</span>
+      <h1 class="section-title animate-fade-up delay-1">Зв'яжіться з <span class="gradient-text">нами</span></h1>
+      <p class="section-desc animate-fade-up delay-2" style="margin:0 auto">Розкажіть про ваш проєкт — ми відповімо протягом 24 годин</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap animate-fade-up">
+          <h2 class="form-title">Надіслати <span class="gradient-text">повідомлення</span></h2>
+          <p class="form-subtitle">Заповніть форму і ми зв'яжемось з вами якнайшвидше</p>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Ваше ім'я *</label>
+                <input type="text" id="name" name="name" placeholder="Іван Петренко" required />
+                <span class="form-error" id="nameError">Введіть ваше ім'я</span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="ivan@company.com" required />
+                <span class="form-error" id="emailError">Введіть коректний email</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" />
+              </div>
+              <div class="form-group">
+                <label for="service">Послуга</label>
+                <select id="service" name="service">
+                  <option value="">Оберіть послугу</option>
+                  <option value="web">Веб-розробка</option>
+                  <option value="software">Програмні рішення</option>
+                  <option value="consulting">IT-консалтинг</option>
+                  <option value="other">Інше</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Тема</label>
+              <input type="text" id="subject" name="subject" placeholder="Коротко про ваш запит" />
+            </div>
+            <div class="form-group">
+              <label for="message">Повідомлення *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Розкажіть детальніше про ваш проєкт, цілі та очікування..." required></textarea>
+              <span class="form-error" id="messageError">Введіть повідомлення</span>
+            </div>
+            <button type="submit" class="btn-primary form-submit">
+              <span>Надіслати повідомлення</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+
+          <!-- SUCCESS MESSAGE -->
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F5B700" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Повідомлення надіслано!</h3>
+            <p>Дякуємо за звернення. Ми зв'яжемось з вами протягом 24 годин.</p>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info animate-fade-up delay-2">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <div>
+              <h4>Телефон</h4>
+              <a href="tel:+4930123456">+49 30 1234567</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@kronex-it.com">info@kronex-it.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <h4>Сайт</h4>
+              <a href="https://www.kronex-it.com" target="_blank">www.kronex-it.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Адреса</h4>
+              <span>Berlin, Deutschland</span>
+            </div>
+          </div>
+
+          <div class="info-hours">
+            <h4>Години роботи</h4>
+            <div class="hours-row">
+              <span>Пн — Пт</span>
+              <span class="hours-time">09:00 — 18:00</span>
+            </div>
+            <div class="hours-row">
+              <span>Сб</span>
+              <span class="hours-time">10:00 — 15:00</span>
+            </div>
+            <div class="hours-row">
+              <span>Нд</span>
+              <span class="hours-time closed">Вихідний</span>
+            </div>
+          </div>
+
+          <div class="info-social">
+            <h4>Соціальні мережі</h4>
+            <div class="social-links" style="margin-top:12px">
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Telegram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.198 2.433a2.242 2.242 0 00-1.022.215l-16.5 6.75a2.25 2.25 0 00.126 4.238l3.553 1.184 1.184 3.553a2.25 2.25 0 003.938.39l1.614-2.42 3.553 2.662a2.25 2.25 0 003.495-1.542l2.25-13.5a2.25 2.25 0 00-2.191-2.53z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-k">K</div>
+            <div class="logo-text-wrap">
+              <span class="logo-name">KRONE<span>X</span></span>
+              <span class="logo-tagline">Code Without Limits</span>
+            </div>
+          </a>
+          <p>Ми створюємо технологічні рішення, що допомагають бізнесу рости та розвиватись у цифровому світі.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="services.html">Послуги</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Послуги</h4>
+          <ul>
+            <li><a href="services.html">Веб-розробка</a></li>
+            <li><a href="services.html">Програмні рішення</a></li>
+            <li><a href="services.html">IT-консалтинг</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакти</h4>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            +49 30 1234567
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@kronex-it.com
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            www.kronex-it.com
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 KRONEX. Всі права захищені.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Telegram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.198 2.433a2.242 2.242 0 00-1.022.215l-16.5 6.75a2.25 2.25 0 00.126 4.238l3.553 1.184 1.184 3.553a2.25 2.25 0 003.938.39l1.614-2.42 3.553 2.662a2.25 2.25 0 003.495-1.542l2.25-13.5a2.25 2.25 0 00-2.191-2.53z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
